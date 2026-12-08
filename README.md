@@ -23,9 +23,7 @@
         <li>Pentesting</li>
         <li>Linux</li>
         <li>Cybersecurity</li>
-        <li>CTFs</li>
-        <li>Problem solving</li>
-        <li>Hardware</li>  
+        <li>Problem solving</li>  
       </ul>
     </td>
   </tr>
